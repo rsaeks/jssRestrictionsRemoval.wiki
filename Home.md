@@ -6,6 +6,6 @@ If you have managed iOS devices in your environment and need to troubleshoot the
 
 ## Updates
 ### 11/26
-Added Usage Page
-Added preference saving across app-launches
-Added GUI Error feedback
+* Added Usage Page  
+* Added preference saving across app-launches  
+* Added GUI Error feedback
