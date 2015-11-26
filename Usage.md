@@ -24,13 +24,13 @@ This app uses a plist in ~/Library/Preferences for persistent data across app-la
 **Data Type:** String  
 **Value:** URL to your JSS
 
-Key Name: kexclusionGID
-Data Type: String
-Value: Group ID number of your exclusion group
+**Key Name:** kexclusionGID  
+**Data Type:** String  
+**Value:** Group ID number of your exclusion group
 
-Key Name: kJSSUsername
-Data Type: String
-Value: Username for logging into the JSS. If you use a service-based account you may provide this username for the user
+**Key Name:** kJSSUsername  
+**Data Type:** String  
+**Value:** Username for logging into the JSS. If you use a service-based account you may provide this username for the user
 
 # End-User Usage
 ## Check connectivity
