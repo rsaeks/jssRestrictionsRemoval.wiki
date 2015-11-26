@@ -19,10 +19,10 @@ Once they have this information they should be good to go
 ## App Management
 This app uses a plist in ~/Library/Preferences for persistent data across app-launches. If you would like to pre-configure the environment for the user by providing the above two pieces of information and then distributing the file you may use the following:
 
-File Name: com.rsaeks.JSS-Restrictions-Removal-Tool.plist  
-Key Name: kJSSURL  
-Data Type: String  
-Value: URL to your JSS
+**File Name: com.rsaeks.JSS-Restrictions-Removal-Tool.plist**  
+**Key Name:** kJSSURL  
+**Data Type:** String  
+**Value:** URL to your JSS
 
 Key Name: kexclusionGID
 Data Type: String
