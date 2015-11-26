@@ -1,5 +1,7 @@
-Welcome to the jssRestrictionsRemoval wiki!
+# JRRT - JSS Restriction Removal Tool
 
-More info to come soon!
+If you have managed iOS devices in your environment and need to troubleshoot them now you can remove and re-apply restrictions quickly without logging into the JSS! 
 
-![](https://photos-6.dropbox.com/t/2/AAB7ieMucUTI9fmUNcwxo2vAJtYVwy9ieEDKazpK4-dw0A/12/620922/png/32x32/3/1448496000/0/2/jssRestrictionsRemovalTool.png/EKymUxjCycXAASAHKAc/00dAc84kH_zftDWG-8f1_cDsNMSx9lu-pRPFWoyIMio?size_mode=3&size=1024x768)
+![](https://photos-6.dropbox.com/t/2/AACSJLnmgay1MznYF1YDzsBPd4ws-k2cqDlQQiudWVYFqQ/12/620922/png/32x32/3/1448571600/0/2/JRRT.png/EKymUxjGycXAASAHKAc/PMMyhoCBTCInW92MSGIFQRDqokefGaBWmUt7dW0vkN4?size_mode=3&size=1024x768)
+
+## Updates
