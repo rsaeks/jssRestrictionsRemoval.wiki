@@ -5,7 +5,7 @@ This app came about because we were looking for a way to delegate iOS device tro
 ## JSS Requirements
 This application works by adding and removing a mobile device to a static mobile device group in your JSS. This group is then scoped as an exclusion to Config profiles that typically set restrictions on member devices. You will need to get the static mobile device group ID number in order to use this app. You can find the group ID number by visiting a group in the JSS and checking the URL:
 
-`https://your.JSSg:8443/staticMobileDeviceGroups.html?id=93&o=r&o=r` in this case, the group ID number is 93
+`https://your.JSS:8443/staticMobileDeviceGroups.html?id=93&o=r&o=r` in this case, the group ID number is 93
 
 The App uses the JSS API in order to add and remove devices. You will need to make sure the JSS login for the user has the ability to read mobile devices and to read / update static mobile device groups.
 
