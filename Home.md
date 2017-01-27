@@ -4,7 +4,7 @@ If you have managed iOS devices in your environment and need to troubleshoot the
 
 ### Please note, this requires 10.10+
 
-![](http://i66.tinypic.com/35d9auf.png)
+![](http://i67.tinypic.com/34i4ln8.jpg)
 
 ## Updates
 ### 11/26
